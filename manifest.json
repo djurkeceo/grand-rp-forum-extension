@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Grand RP Forum Dark Mode",
+  "version": "1.0.0",
+  "description": "Dark mode za GrandRP forum",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://gta5grand.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GTA5Grand Dark Mode"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["dark.css"],
+      "matches": ["https://gta5grand.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://gta5grand.com/forum/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

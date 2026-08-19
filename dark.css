@@ -1,0 +1,1041 @@
+/* GTA5Grand Forum - Dark Mode (XenForo) */
+
+:root {
+  --g5-bg: #0f1116;
+  --g5-bg-alt: #171a21;
+  --g5-panel: #1c2029;
+  --g5-panel-alt: #222735;
+  --g5-border: #2d3342;
+  --g5-border-light: #3a4154;
+  --g5-text: #d3d8e0;
+  --g5-text-dim: #98a0b0;
+  --g5-heading: #f2f4f7;
+  --g5-accent: #7c5bf1;
+  --g5-accent-hover: #8f72f3;
+  --g5-danger: #e05252;
+  --g5-success: #4fc08d;
+  --g5-input-bg: #12151c;
+}
+
+html, body, #XF {
+  background: var(--g5-bg) !important;
+  color: var(--g5-text) !important;
+}
+
+html {
+  scrollbar-color: var(--g5-border) var(--g5-bg);
+}
+
+body, .p-pageWrapper, .p-body, .p-body-inner {
+  background: var(--g5-bg) !important;
+  color: var(--g5-text) !important;
+}
+
+/* ===== Tekst ===== */
+h1, h2, h3, h4, h5, h6,
+.p-title-value, .block-header, .menu-header,
+.node-title, .structItem-title, .message-content h1,
+.message-content h2, .message-content h3, .message-content h4,
+.message-content h5, .message-content h6 {
+  color: var(--g5-heading) !important;
+}
+
+p, li, dd, dt, td, th, blockquote, pre {
+  color: var(--g5-text) !important;
+}
+
+a, .menu-linkRow, .node-title a, .structItem-title a,
+.username, .node-extra-title, .subNodeLink {
+  color: var(--g5-accent-hover) !important;
+}
+
+a:hover, .menu-linkRow:hover, .node-title a:hover,
+.structItem-title a:hover, .username:hover {
+  color: #b3a4f7 !important;
+}
+
+.muted, .dimmed, .u-muted, .node-extra-date,
+.node-extra-user, .structItem-minor, .pairs dt,
+.message-meta, .message-attribution, time {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Paneli / blokovi ===== */
+.block-container, .block, .menu-content, .menu-row,
+.blockMessage, .blockMessage--default,
+.widget, .widget-container, .widget-header,
+.overlay-container, .overlay-title, .overlay-content,
+.message, .message-inner, .message-cell,
+.avatar, .bbCodeBlock, .bbCodeQuote, .bbCodeCode,
+.bbCodeBlock blockquote, .form-row, .form-row--tight,
+.quickReply, .quickReply-content,
+.p-breadcrumbs, .breadcrumb, .p-sectionLinks,
+.p-footer, .privacyBar, .notice,
+.th-stackpack-*, .structItem--thread, .structItemContainer,
+.dataList-row, .dataList-cell,
+.pollResults, .pollResult,
+.reactionBar, .js-reactionBar,
+li[class*="list"], .inlineMod, .pageNav-main a,
+.searchResult, .searchResult-block {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Navigacija ===== */
+.p-nav, .p-nav-inner, .p-navSticky, .p-navgroup {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+}
+
+.p-navEl-link, .p-navgroup-link, .p-sectionLinks a {
+  color: var(--g5-text) !important;
+}
+
+.p-navEl.is-selected .p-navEl-link,
+.p-navEl.is-selected,
+.p-navEl.is-selected .p-navEl-splitTrigger {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+.p-navEl-link:hover, .p-navgroup-link:hover,
+.p-sectionLinks a:hover {
+  color: var(--g5-accent-hover) !important;
+  background: var(--g5-panel-alt) !important;
+}
+
+.p-sectionLinks {
+  background: var(--g5-panel) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.p-footer, .p-footer-inner {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text-dim) !important;
+}
+
+.p-footer-row-opposite, .p-footer a {
+  color: var(--g5-text) !important;
+}
+
+.p-breadcrumbs li, .p-breadcrumbs a,
+.p-breadcrumbs .crumb, .p-breadcrumbs .crust a {
+  color: var(--g5-text-dim) !important;
+}
+
+.p-breadcrumbs a:hover {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Hover na redove ===== */
+.structItem--thread:hover, .node:hover, .dataList-row:hover,
+.node-body:hover, .structItem:hover {
+  background: var(--g5-panel-alt) !important;
+}
+
+.structItem-cell, .node-body, .node-main, .node-extra {
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Dugmad ===== */
+.button, button, .button--plain, .button--link {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.button:hover, button:hover {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+.button--primary, .button--cta, .button--icon, .button--active {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+  border-color: var(--g5-accent) !important;
+}
+
+.button--primary:hover, .button--cta:hover {
+  background: var(--g5-accent-hover) !important;
+}
+
+.button--link, .menuTrigger, .collapseTrigger {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Inputi ===== */
+input[type="text"], input[type="email"], input[type="password"],
+input[type="search"], input[type="number"], input[type="url"],
+select, textarea, .input, .input--textarea, .input--search {
+  background: var(--g5-input-bg) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border-light) !important;
+}
+
+input:focus, textarea:focus, .input:focus {
+  border-color: var(--g5-accent) !important;
+  outline: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--g5-text-dim) !important;
+  opacity: 1;
+}
+
+/* ===== Meniji / dropdown ===== */
+.menu, .menu-content, .menu-row, .menu-row--alt, .menu-header,
+.menu-footer, .menu-separator, .menu-linkRow {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.menu-linkRow:hover {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+.menu-separator {
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Etikete / labele ===== */
+.label {
+  color: #fff !important;
+  background: var(--g5-accent) !important;
+}
+
+.label--red, .label--important {
+  background: var(--g5-danger) !important;
+}
+
+.label--skyBlue, .label--green, .label--olive {
+  background: #2f5f8f !important;
+}
+
+.label--orange, .label--yellow, .label--gold {
+  background: #b07d2a !important;
+}
+
+.label--gray, .label--grey {
+  background: var(--g5-text-dim) !important;
+}
+
+.label--purple, .label--violet {
+  background: var(--g5-accent) !important;
+}
+
+/* ===== Ikone ===== */
+.fa--xf, .fa, .fas, .far, .fab, i[class*="fa"] {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Slike ===== */
+img {
+  filter: brightness(0.88) contrast(1.05);
+}
+
+img.avatar, .avatar img {
+  filter: none;
+}
+
+/* ===== Poruke / postovi ===== */
+.message-content, .message-body, .message-userDetails,
+.message-attribution, .message-footer {
+  color: var(--g5-text) !important;
+}
+
+.message-user, .message-userDetails, .message-attribution,
+.message-avatar, .messageInfo {
+  border-color: var(--g5-border) !important;
+  background: var(--g5-panel) !important;
+}
+
+.message--post, .message--simple, .message--event {
+  border-color: var(--g5-border) !important;
+  background: var(--g5-panel) !important;
+}
+
+/* ===== Citati / kod ===== */
+.bbCodeBlock-title, .bbCodeQuote .bbCodeBlock-title,
+.bbCodeCode .bbCodeBlock-title {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+}
+
+.bbCodeQuote blockquote {
+  background: var(--g5-bg-alt) !important;
+  border-left: 3px solid var(--g5-accent) !important;
+}
+
+.bbCodeCode {
+  background: #0b0d11 !important;
+  color: #d4d4d4 !important;
+}
+
+.bbCodeSpoiler, .bbCodeSpoiler-content {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+}
+
+.bbCodeInline, code {
+  background: var(--g5-panel-alt) !important;
+  color: #e8b7b7 !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Tabele ===== */
+table, .dataList, .dataList-table, .dataList-rows {
+  background: var(--g5-panel) !important;
+  border-color: var(--g5-border) !important;
+}
+
+th, .dataList-header, .dataList-row--header {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+  border-color: var(--g5-border) !important;
+}
+
+td {
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Sidebar / widgeti ===== */
+.p-body-sidebar, .widget, .widget-container,
+.sidebar, .sidebar-block, .widget-content {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.widget-header, .sidebar-block-header {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Tabs ===== */
+.tabs, .tabLinks, .tabs-tabList, .tabList {
+  background: var(--g5-panel) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.tabs-tab, .tabLinks-tab, .tabList-tab {
+  color: var(--g5-text-dim) !important;
+}
+
+.tabs-tab.is-active, .tabLinks-tab.is-active,
+.tabList-tab.is-active {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+.tabs-tab:hover, .tabLinks-tab:hover {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Paginacija ===== */
+.pageNav-main a, .pageNav-page, .pageNav-jump {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.pageNav-main .pageNav-page.is-active,
+.pageNav-page--current {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+.pageNav-main a:hover {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Overlay / modal ===== */
+.overlay-container, .overlay, .overlay-content,
+.overlay-header, .overlay-title, .overlay-footer {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.overlay-scroller, .overlay-inner {
+  background: var(--g5-panel) !important;
+}
+
+/* ===== Guest poruka i notice ===== */
+.p-guest--message, .p-guest--message--container,
+.p-guest--message--inner, .p-guest--message h1 {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+}
+
+/* ===== Checkbox / radio ===== */
+.iconic > i, .iconic--toggle > i {
+  background: var(--g5-input-bg) !important;
+  border-color: var(--g5-border-light) !important;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--g5-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--g5-border);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--g5-border-light);
+}
+
+/* ===== Thread lista (structItem) ===== */
+.structItem, .structItem-cell, .structItem-container,
+.structItemContainer, .structItemContainer-group,
+.structItem--quickCreate, .stickyItemContainer {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.structItem-cell:hover, .structItem:hover {
+  background: var(--g5-panel-alt) !important;
+}
+
+.structItem-statuses, .structItem-iconContainer,
+.structItem-extraInfo, .structItem-parts,
+.structItem-minor, .structItem-latestDate {
+  background: transparent !important;
+  color: var(--g5-text-dim) !important;
+}
+
+.structItem-title a, .structItem-latestDate a {
+  color: var(--g5-heading) !important;
+}
+
+.structItem-title a:hover {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Filter bar ===== */
+.block-outer, .block-outer-main, .block-outer-opposite,
+.block-filterBar, .filterBar, .filterBar-menuTrigger,
+.filterBar-label, .filterBar--active {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.filterBar-menuTrigger {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Quick create forma ===== */
+.quickCreate, .structItem--quickCreate,
+.formRow, .formRow-labelWrapper, .formRow-label,
+.discu-minorHeader {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.discu-minorHeader--main, .discu-minorHeader--stats,
+.discu-minorHeader--last {
+  color: var(--g5-text-dim) !important;
+}
+
+.formRow-label {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Paginacija ===== */
+.pageNavWrapper, .pageNav, .pageNavSimple,
+.pageNavSimple-el, .pageNav-jump {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.pageNavSimple-el:hover, .pageNav-jump:hover {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Button grupa / mod dozvola ===== */
+.buttonGroup, .inlineModButton, .inlineModButton-label,
+.inlineModButton-count {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Input grupa ===== */
+.inputGroup, .inputGroup-text, .inputGroup-splitter {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.inputGroup-text {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Prefix meni ===== */
+.menuTrigger, .menuTrigger--prefix, .menuPrefix,
+.menu-scroller {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.menuTrigger {
+  color: var(--g5-accent-hover) !important;
+}
+
+.menuPrefix:hover {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Sidebar blokovi ===== */
+.block-minorHeader, .block-row, .block-row--minor,
+.sidebar-block, .widget-content, .widget-content-main {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.block-minorHeader {
+  color: var(--g5-heading) !important;
+}
+
+/* ===== Naslov stranice ===== */
+.p-body-header, .p-body-header-content, .p-title,
+.p-title-value, .p-title-pageAction, .p-body-nav,
+.p-breadcrumbs--container {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.p-title-value {
+  color: var(--g5-heading) !important;
+}
+
+/* ===== Kategorije foruma ===== */
+.block-header, .block-header a, .block-header .block-header-icon {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-heading) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.block-header a {
+  color: var(--g5-accent-hover) !important;
+}
+
+.block-header a:hover {
+  color: #b3a4f7 !important;
+}
+
+/* ===== Sub-forumi / arhive ===== */
+.node-subNodeMenu, .subNodeMenu, .subNodeLink,
+.subNodeLink-icon, .subNodeLink--unread,
+.node--newIndicator, .node-extra-placeholder,
+.labelLink, .structItem-pageJump, .pairs,
+.pairs--justified, .pairs--rows, .pairs--inline {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.subNodeLink {
+  color: var(--g5-text-dim) !important;
+}
+
+.subNodeLink:hover {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-accent-hover) !important;
+}
+
+.subNodeLink-icon {
+  color: var(--g5-text-dim) !important;
+}
+
+.node--newIndicator {
+  color: var(--g5-accent-hover) !important;
+  font-weight: 700;
+}
+
+.node-extra-placeholder {
+  color: var(--g5-text-dim) !important;
+}
+
+.pairs dd {
+  color: var(--g5-text) !important;
+}
+
+.pairs dt {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Meni sub-foruma (dropdown) ===== */
+.node-subNodeMenu .menu, .node-subNodeMenu .menu-content,
+.node-subNodeMenu .menu-row, .node-subNodeMenu .menu-header,
+.node-subNodeMenu .subNodeMenu li {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Quick reply / editor ===== */
+.message--quickReply, .message-editorWrapper,
+.message-cell--user, .message-cell--main,
+.message-user, .message-avatar,
+.message-avatar-wrapper, .message-userArrow,
+.formButtonGroup, .formButtonGroup-primary {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Froala editor ===== */
+.fr-box, .fr-wrapper, .fr-toolbar,
+.fr-element, .fr-second-toolbar,
+.fr-btn-grp, .fr-btn, .fr-command,
+.fr-more-toolbar, .fr-newline {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.fr-btn {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text-dim) !important;
+}
+
+.fr-btn:hover, .fr-command:hover {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+}
+
+.fr-btn svg, .fr-btn i, .fr-command i,
+.fr-btn .far, .fr-command .far, .fr-command .fas {
+  color: var(--g5-text-dim) !important;
+}
+
+.fr-box .fr-element.fr-view {
+  background: var(--g5-input-bg) !important;
+  color: var(--g5-text) !important;
+}
+
+.fr-placeholder {
+  color: var(--g5-text-dim) !important;
+}
+
+.fr-dropdown-menu, .fr-dropdown-wrapper,
+.fr-dropdown-content, .fr-dropdown-list,
+.fr-dropdown-list li, .fr-dropdown-list a {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.fr-dropdown-list a:hover {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+}
+
+/* ===== Node lista (forumi) ===== */
+.node, .node-body, .node-main, .node-icon,
+.node-stats, .node-extra, .node-title,
+.node-meta, .node-statsMeta, .node-subNodeMenu,
+.node-description, .node-description--tooltip {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.node-title a {
+  color: var(--g5-heading) !important;
+}
+
+.node-title a:hover {
+  color: var(--g5-accent-hover) !important;
+}
+
+.node-description {
+  color: var(--g5-text-dim) !important;
+}
+
+.node-icon i, .node-icon .fa--xf {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Komentari / profil postovi ===== */
+.comment, .comment-body, .comment-content,
+.comment-header, .comment-footer,
+.comment-avatar, .comment-avatar a,
+.comment-meta, .comment-text, .comment-actions,
+.comment-replies, .comment-reply,
+.comment-list, .comment-item, .comment-inner,
+.comment-placeholder {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.comment-avatar a:hover {
+  background: var(--g5-panel-alt) !important;
+}
+
+.comment-meta, .comment-actions, .comment-time {
+  color: var(--g5-text-dim) !important;
+}
+
+.comment-content a {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Status blok / reakcije ===== */
+.blockStatus, .blockStatus--info, .blockStatus--success,
+.blockStatus--error, .blockStatus--warning,
+.blockStatus-message, .blockStatus-message--info,
+.blockStatus-message--locked,
+.blockStatus-message--deleted,
+.blockStatus-message--moderated,
+.blockStatus-message--archived,
+.blockStatus-message--unapproved {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.blockStatus--info {
+  border-left: 3px solid var(--g5-accent) !important;
+}
+
+.blockStatus--success {
+  border-left: 3px solid var(--g5-success) !important;
+}
+
+.blockStatus--error {
+  border-left: 3px solid var(--g5-danger) !important;
+}
+
+.blockStatus--warning {
+  border-left: 3px solid var(--g5-danger) !important;
+}
+
+.blockStatus-message--locked {
+  border-left: 3px solid var(--g5-danger) !important;
+}
+
+/* ===== Custom polja u statusu (pairs--customField) ===== */
+.pairs--customField, .pairs--columns,
+.pairs--fixedSmall, .pairs--customField dt,
+.pairs--customField dd, .pairs--columns dt,
+.pairs--columns dd, .blockStatus .pairs,
+.blockStatus .pairs dt, .blockStatus .pairs dd {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.pairs--customField dt, .blockStatus .pairs dt {
+  color: var(--g5-text-dim) !important;
+}
+
+.pairs--customField dd, .blockStatus .pairs dd {
+  color: var(--g5-text) !important;
+}
+
+.pairs--customField dd a {
+  color: var(--g5-accent-hover) !important;
+}
+
+.reactionsBar, .reactionsBar.is-active,
+.reactionsBar-link, .reactionSummary,
+.reactionSummary li, .reaction,
+.reaction--small, .reaction-sprite,
+.reactionsBar .reaction {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.reactionsBar-link {
+  color: var(--g5-accent-hover) !important;
+}
+
+.reactionsBar-link:hover {
+  color: #b3a4f7 !important;
+}
+
+.reaction i, .reaction--small i {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Reakcije - tamna pozadina da obojeni emoji bude vidljiv ===== */
+.reaction, .reaction--small, .reaction--medium, .reaction--large,
+.reaction--1, .reaction--2, .reaction--3, .reaction--4,
+.reaction--5, .reaction--6, .reaction--7 {
+  background-color: var(--g5-panel-alt) !important;
+  border-color: var(--g5-border-light) !important;
+}
+
+.reaction-sprite {
+  filter: none !important;
+}
+
+/* ===== Forma za post (Post thread / reply) ===== */
+.js-inlineNewPostFields, .formRow, .formRow--input,
+.formRow--customField, .formRow-labelWrapper,
+.formRow-label, .formRow-hint, .formRow-explain,
+.formRowSep, .formRow--mergePrev, .formRow--mergeNext,
+.formRow--noTopPadding, .inputChoices,
+.inputChoices-choice, .inputChoices-dependencies,
+.inputChoices-option, .inputDate,
+.inputGroup--date, .inputDate-icon, .js-dateTrigger,
+.field_YourID, .field_PlayerReportID,
+.field_PlayerReportSuspect, .field_PlayerReportDate,
+.field_PlayerReportTime, .field_PlayerReportProof {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.formRow-label {
+  color: var(--g5-heading) !important;
+}
+
+.formRow-hint {
+  color: var(--g5-text-dim) !important;
+}
+
+.formRow-explain {
+  color: var(--g5-text-dim) !important;
+  font-size: 12px;
+}
+
+.formRowSep {
+  border-color: var(--g5-border) !important;
+  background: var(--g5-border) !important;
+}
+
+.inputChoices-choice, .inputChoices-option {
+  background: var(--g5-panel-alt) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.inputChoices-choice label {
+  color: var(--g5-text) !important;
+}
+
+.inputDate-icon, .js-dateTrigger {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Forma - specifičniji selektori (pobeđuju sajt CSS) ===== */
+.formRow > dt,
+.formRow dt .formRow-labelWrapper,
+.formRow dt .formRow-label,
+.formRow dt .formRow-hint,
+.js-inlineNewPostFields .formRow-labelWrapper,
+.js-inlineNewPostFields .formRow-label,
+.js-inlineNewPostFields .formRow-hint {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+}
+
+.formRow dt .formRow-label {
+  color: var(--g5-heading) !important;
+}
+
+.formRow dt .formRow-hint {
+  color: var(--g5-text-dim) !important;
+}
+
+html body .js-inlineNewPostFields .formRow dt,
+html body .js-inlineNewPostFields .formRow dt .formRow-labelWrapper,
+html body .js-inlineNewPostFields .formRow dt .formRow-label,
+html body .js-inlineNewPostFields .formRow dt .formRow-hint {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+}
+
+html body .js-inlineNewPostFields .formRow dt .formRow-label {
+  color: var(--g5-heading) !important;
+}
+
+html body .js-inlineNewPostFields .formRow dd,
+html body .js-inlineNewPostFields .formRow dd .input,
+html body .js-inlineNewPostFields .formRow dd .inputGroup,
+html body .js-inlineNewPostFields .formRow dd .formRow-explain {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+}
+
+html body .js-inlineNewPostFields .formRow dd .formRow-explain {
+  color: var(--g5-text-dim) !important;
+}
+
+/* Poslednja odbrana: ceo formRow u svakom kontekstu */
+body .formRow,
+body .formRow dt,
+body .formRow dd,
+body .formRow .formRow-label,
+body .formRow .formRow-labelWrapper,
+body .formRow .formRow-hint,
+body .formRow .formRow-explain {
+  background-color: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+}
+
+/* ===== CTA dugmad u glavi ===== */
+.p-title-pageAction .button--cta {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Forma - kompletan kontejner ===== */
+.form, .form-block, .block-form, .form-buttonBar,
+.block-body, .js-inlineNewPostFields,
+.formRow, .formRow-labelWrapper, .formRow-label,
+.formRow-hint, .formRow-explain, .formRowSep,
+.inputChoices, .inputChoices-choice,
+.inputChoices-dependencies, .inputChoices-option,
+.inputDate, .inputGroup--date,
+input.input, textarea.input, select.input {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Citat (quote) - svi kontejneri ===== */
+.bbCodeQuote, .bbCodeBlock, .quoteContainer,
+.quote, .js-quote, .quoteMessage, .attribution,
+.message-body, .message-content,
+.message-quote, .bbCodeQuote blockquote,
+.bbCodeQuote .bbCodeBlock-body,
+blockquote.bbCodeQuote, .bbCodeQuote--expandable {
+  background: var(--g5-bg-alt) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.bbCodeQuote blockquote {
+  border-left: 3px solid var(--g5-accent) !important;
+}
+
+.bbCodeQuote .bbCodeBlock-title,
+.attribution, .quoteHeader {
+  background: var(--g5-panel-alt) !important;
+  color: var(--g5-heading) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.bbCodeQuote blockquote b, .bbCodeQuote blockquote i,
+.bbCodeQuote blockquote a, .bbCodeQuote blockquote span {
+  background: transparent !important;
+  color: var(--g5-text) !important;
+}
+
+/* ===== Notification badge ===== */
+.notification-badge, .badge, .js-badge {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Off-canvas meni ===== */
+.offCanvasMenu-content, .offCanvasMenu-header,
+.offCanvasMenu-linkHolder, .offCanvasMenu-link {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Search rezultati ===== */
+.searchResult, .searchResult-block, .searchResult-header {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Profile / statistika ===== */
+.memberHeader, .memberHeader-main, .memberHeader-avatar,
+.userBanner, .userBanner--primary {
+  background: var(--g5-panel) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.userBanner {
+  background: var(--g5-accent) !important;
+  color: #fff !important;
+}
+
+/* ===== Editor (tekst formatiranje) ===== */
+.fr-box, .fr-wrapper, .fr-toolbar,
+.fr-element, .fr-toolbar .fr-command {
+  background: var(--g5-input-bg) !important;
+  color: var(--g5-text) !important;
+  border-color: var(--g5-border) !important;
+}
+
+.fr-box .fr-element.fr-view {
+  background: var(--g5-input-bg) !important;
+  color: var(--g5-text) !important;
+}
+
+.fr-box .fr-element.fr-view a {
+  color: var(--g5-accent-hover) !important;
+}
+
+/* ===== Kolaps/expand triger ===== */
+.collapseTrigger {
+  color: var(--g5-text-dim) !important;
+}
+
+/* ===== Opšti hover pregled ===== */
+.hScroller-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===== GLOBALNO: svi borderi tamni ===== */
+.p-pageWrapper *,
+body * {
+  border-color: var(--g5-border) !important;
+}
+
+/* ===== Zaštita bojenih (akcentnih) bordera ===== */
+.label, .button--primary, .button--cta,
+.button--active, .userBanner,
+.notification-badge, .badge, .js-badge,
+input:focus, textarea:focus, .input:focus,
+.pageNav-main .pageNav-page.is-active,
+.pageNav-page--current,
+.p-navEl.is-selected,
+.p-navEl.is-selected .p-navEl-link {
+  border-color: var(--g5-accent) !important;
+}
+
+.label--red, .label--important {
+  border-color: var(--g5-danger) !important;
+}
+
+.bbCodeQuote blockquote {
+  border-left-color: var(--g5-accent) !important;
+}
+
+.avatar, .avatar img, .avatar--default,
+.avatar--default--dynamic {
+  border-color: var(--g5-border-light) !important;
+}
